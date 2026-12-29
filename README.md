@@ -1,22 +1,23 @@
-![Ali Hasanzade — Embedded Software Engineering Focus](assets/profile-banner.svg)
+![Ali Hasanzade · Embedded Software Engineering](assets/profile-banner.svg)
 
-I’m building a foundation in **embedded software engineering** through C++ projects that explore data structures, testing, and performance trade-offs. I’m interested in how software interacts with hardware and behaves under timing and memory constraints.
-
-[View selected work](#selected-work) · [Explore embedded focus](#embedded-focus)
+I write C++ and study how design choices affect memory use and execution time. My main interest is embedded software, especially the point where a line of code becomes a signal you can measure.
 
 ## Selected work
 
-**[Emergency Dispatch Queue](https://github.com/ALi-Hasanzadeh/VSA-son/tree/main/Variant-A)**  
-A C++17 case study that compares an array-based queue with a max heap and hash table. It documents seven test scenarios and benchmarks workloads of up to 100,000 requests to examine time and memory trade-offs.  
-[Source code](https://github.com/ALi-Hasanzadeh/VSA-son/blob/main/Variant-A/variant_a.cpp) · [Tests and benchmarks](https://github.com/ALi-Hasanzadeh/VSA-son/blob/main/Variant-A/README.md)
+### [Emergency dispatch queue](https://github.com/ALi-Hasanzadeh/VSA-son/tree/main/Variant-A)
 
-**[Data Structures & Algorithms Portfolio](https://github.com/ALi-Hasanzadeh/VSA-son)**  
-C++ implementations of linked lists, stacks, queues, binary search trees, and merge sort, with examples that show how each structure is used.
+How much does the choice of queue matter when dispatchers also need to look up past requests?
 
-## Embedded focus
+I compared two C++17 implementations using **100,000 simulated requests** and 1,000 history lookups. A max heap with a hash table completed the workload in **22.6 ms**, compared with **478.8 ms** for a sorted array with linear search. The sorted array was faster at removing the highest-priority request because it kept that request at the end.
 
-![An embedded system reads inputs through peripherals, processes them in firmware, and drives outputs.](assets/embedded-signal-flow.svg)
+[View C++ source](https://github.com/ALi-Hasanzadeh/VSA-son/blob/main/Variant-A/variant_a.cpp) · [See tests and measurements](https://github.com/ALi-Hasanzadeh/VSA-son/blob/main/Variant-A/README.md)
 
-I’m exploring **microcontroller peripherals**, **firmware and device drivers**, and **hardware debugging**. I’m especially interested in how interfaces such as UART, I²C, and SPI connect firmware to the hardware it controls.
+### [Data structures and algorithms](https://github.com/ALi-Hasanzadeh/VSA-son)
 
-[Browse public repositories](https://github.com/ALi-Hasanzadeh?tab=repositories)
+My C++ exercises include a [playlist built with a linked list](https://github.com/ALi-Hasanzadeh/VSA-son/blob/main/VSA-LAB2/task1_playlist.cpp), an [undo stack](https://github.com/ALi-Hasanzadeh/VSA-son/blob/main/VSA-LAB2/task2_undostack.cpp) and a [print queue](https://github.com/ALi-Hasanzadeh/VSA-son/blob/main/VSA-LAB2/task3_printqueue.cpp).
+
+## A byte on the wire
+
+Here’s what the first letter of my name looks like on a UART line. The transmitter sends the eight bits of `A` least significant bit first, between a low start bit and a high stop bit.
+
+![UART 8N1 frame for A, hexadecimal 41. Data bits in transmission order are 1 0 0 0 0 0 1 0.](assets/embedded-signal-flow.svg)

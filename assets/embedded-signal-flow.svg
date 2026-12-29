@@ -1,28 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-labelledby="title">
-  <title id="title">Embedded signal flow from inputs through firmware to outputs</title>
-  <rect x="1" y="1" width="958" height="194" rx="17" fill="#101927" stroke="#3d5167" stroke-width="2"/>
-  <g fill="#182638" stroke="#496680" stroke-width="2">
-    <rect x="28" y="26" width="258" height="144" rx="12"/>
-    <rect x="352" y="26" width="256" height="144" rx="12" fill="#183231" stroke="#63ebbd"/>
-    <rect x="674" y="26" width="258" height="144" rx="12"/>
-  </g>
-  <g stroke="#78e8c4" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M300 98h38m-9-8 9 8-9 8m293-8h38m-9-8 9 8-9 8"/>
-    <path d="M54 74h9l7-16 10 24 7-16h9"/>
-    <rect x="382" y="54" width="25" height="24" rx="4"/>
-    <path d="M377 61h5m-5 10h5m25-10h5m-5 10h5m-23-22v5m11-5v5m-11 24v5m11-5v5"/>
-    <path d="M700 77h10V58h13v19h13"/>
-  </g>
-  <g font-family="Arial, DejaVu Sans, sans-serif">
-    <g fill="#f0f6fd" font-size="29" font-weight="700">
-      <text x="54" y="117">Inputs</text>
-      <text x="378" y="117">Firmware</text>
-      <text x="700" y="117">Outputs</text>
-    </g>
-    <g fill="#bdcddd" font-size="20">
-      <text x="54" y="145">Sensors · GPIO</text>
-      <text x="378" y="145">Drivers · Logic</text>
-      <text x="700" y="145">PWM · Telemetry</text>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="186" viewBox="0 0 1000 186">
+  <title>UART 8N1 · ASCII A, 0x41, least significant bit first</title>
+  <defs>
+    <clipPath id="frame"><rect width="1000" height="186" rx="14"/></clipPath>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#52716a" opacity=".19"/></pattern>
+  </defs>
+  <g clip-path="url(#frame)" font-family="Arial, sans-serif" fill="#203c39">
+    <rect width="1000" height="186" fill="#f5f3ec"/>
+    <text x="40" y="44" font-size="24" font-weight="bold">UART</text>
+    <text x="126" y="44" font-size="21" fill="#526c63">8N1</text>
+    <text x="960" y="44" text-anchor="end" font-size="22" font-family="monospace">ASCII ‘A’  /  0x41</text>
+    <rect x="100" y="66" width="80" height="70" fill="#eadfcd"/>
+    <rect x="820" y="66" width="80" height="70" fill="#eadfcd"/>
+    <rect x="180" y="66" width="640" height="70" fill="#e3ebe2"/>
+    <path d="M100 66v70
+      M180 66v70
+      M260 66v70
+      M340 66v70
+      M420 66v70
+      M500 66v70
+      M580 66v70
+      M660 66v70
+      M740 66v70
+      M820 66v70
+      M900 66v70" stroke="#95a99e" stroke-dasharray="3 4"/>
+    <path d="M40 80H100V122H180V80H260V122H660V80H740V122H820V80H960" stroke="#286056" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    <g font-size="20" text-anchor="middle"><text x="140" y="163">Start</text>
+      <text x="220" y="163">1</text>
+      <text x="300" y="163">0</text>
+      <text x="380" y="163">0</text>
+      <text x="460" y="163">0</text>
+      <text x="540" y="163">0</text>
+      <text x="620" y="163">0</text>
+      <text x="700" y="163">1</text>
+      <text x="780" y="163">0</text>
+      <text x="860" y="163">Stop</text></g>
   </g>
 </svg>
