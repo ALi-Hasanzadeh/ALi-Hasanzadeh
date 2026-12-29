@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-labelledby="title">
+  <title id="title">Embedded signal flow from inputs through firmware to outputs</title>
+  <rect x="1" y="1" width="958" height="194" rx="17" fill="#101927" stroke="#3d5167" stroke-width="2"/>
+  <g fill="#182638" stroke="#496680" stroke-width="2">
+    <rect x="28" y="26" width="258" height="144" rx="12"/>
+    <rect x="352" y="26" width="256" height="144" rx="12" fill="#183231" stroke="#63ebbd"/>
+    <rect x="674" y="26" width="258" height="144" rx="12"/>
+  </g>
+  <g stroke="#78e8c4" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 98h38m-9-8 9 8-9 8m293-8h38m-9-8 9 8-9 8"/>
+    <path d="M54 74h9l7-16 10 24 7-16h9"/>
+    <rect x="382" y="54" width="25" height="24" rx="4"/>
+    <path d="M377 61h5m-5 10h5m25-10h5m-5 10h5m-23-22v5m11-5v5m-11 24v5m11-5v5"/>
+    <path d="M700 77h10V58h13v19h13"/>
+  </g>
+  <g font-family="Arial, DejaVu Sans, sans-serif">
+    <g fill="#f0f6fd" font-size="29" font-weight="700">
+      <text x="54" y="117">Inputs</text>
+      <text x="378" y="117">Firmware</text>
+      <text x="700" y="117">Outputs</text>
+    </g>
+    <g fill="#bdcddd" font-size="20">
+      <text x="54" y="145">Sensors · GPIO</text>
+      <text x="378" y="145">Drivers · Logic</text>
+      <text x="700" y="145">PWM · Telemetry</text>
+    </g>
+  </g>
+</svg>
