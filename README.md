@@ -1,4 +1,4 @@
-![Hello, I'm Ali. Embedded software and robotics student.](assets/profile-banner.svg)
+![Hello, I'm Ali. Embedded software and robotics student.](assets/oxide-board.svg)
 
 ![Now building a robotic hand. Learning embedded software development in C.](assets/now.svg)
 
@@ -18,4 +18,4 @@
 
 ## My initial on the wire
 
-![UART 8N1 frame for the letter A, hexadecimal 41. Start low, then 1 0 0 0 0 0 1 0, then stop high.](assets/embedded-signal-flow.svg)
+![UART 8N1 frame for the letter A, hexadecimal 41. Start low, then 1 0 0 0 0 0 1 0, then stop high.](assets/uart-scope.svg)
