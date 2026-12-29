@@ -6,6 +6,45 @@ text{font-family:Arial,sans-serif;fill:#f7eee0}
 .orange{fill:#ff905e}
 .muted{fill:#c4c1b8}
 
+/* Each joint follows the previous one, with a shorter pause on release. */
+@media (prefers-reduced-motion: no-preference) {
+  .digit * { animation-duration:5.8s; animation-delay:var(--start); animation-timing-function:cubic-bezier(.4,0,.3,1); animation-iteration-count:infinite }
+  .base { animation-name:base }
+  .middle { animation-name:middle }
+  .tip { animation-name:tip }
+  .hinge { animation-name:hinge }
+  .end { animation-name:end }
+  .thumb { animation-name:thumb }
+  .thumbTip { animation-name:thumbTip }
+}
+@keyframes base {
+  0%,29%,100% { transform:scaleY(1) }
+  12%,15% { transform:scaleY(.48) }
+}
+@keyframes hinge {
+  0%,29%,100% { transform:translateY(var(--open)) }
+  12%,15% { transform:translateY(var(--bent)) }
+}
+@keyframes middle {
+  0%,2%,28%,100% { transform:scaleY(1) }
+  13%,15% { transform:scaleY(-.83) }
+}
+@keyframes end {
+  0%,2%,28%,100% { transform:translateY(var(--straight)) }
+  13%,15% { transform:translateY(var(--curl)) }
+}
+@keyframes tip {
+  0%,3%,27%,100% { transform:scaleY(1) }
+  13%,15% { transform:scaleY(-.98) }
+}
+@keyframes thumb {
+  0%,29%,100% { transform:rotate(0deg) }
+  12%,15% { transform:rotate(65deg) }
+}
+@keyframes thumbTip {
+  0%,3%,27%,100% { transform:rotate(0deg) }
+  13%,15% { transform:rotate(43deg) }
+}
 </style>
 <rect x="1" y="1" width="798" height="258" rx="18" fill="#151618" stroke="#454442" stroke-width="2"/>
 <text x="34" y="48" font-size="25" class="mono orange">NOW BUILDING</text>
@@ -15,29 +54,65 @@ text{font-family:Arial,sans-serif;fill:#f7eee0}
 <text x="32" y="220" font-size="30" font-weight="bold">Embedded software development in C</text>
 <g transform="translate(681 146) rotate(12)" fill="#27292b" stroke="#c6c3b9" stroke-width="2.5" stroke-linejoin="round">
 <path d="M-31 42v31h61V42M-40 -22H44v48L25 52h-48L-40 25Z"/>
-<g transform="translate(-31 -21) rotate(-8)">
-<rect x="-8" y="-39" width="16" height="38" rx="6"/>
-<rect x="-8" y="-75" width="16" height="36" rx="7"/>
-<circle cy="-39" r="5" stroke="#ff905e"/><circle r="5" stroke="#ff905e"/>
-</g>
-<g transform="translate(-9 -21) rotate(-2)">
-<rect x="-8" y="-39" width="16" height="38" rx="6"/>
-<rect x="-8" y="-88" width="16" height="49" rx="7"/>
-<circle cy="-39" r="5" stroke="#ff905e"/><circle r="5" stroke="#ff905e"/>
-</g>
-<g transform="translate(13 -21) rotate(4)">
-<rect x="-8" y="-39" width="16" height="38" rx="6"/>
-<rect x="-8" y="-80" width="16" height="41" rx="7"/>
-<circle cy="-39" r="5" stroke="#ff905e"/><circle r="5" stroke="#ff905e"/>
-</g>
-<g transform="translate(35 -21) rotate(12)">
-<rect x="-8" y="-39" width="16" height="38" rx="6"/>
-<rect x="-8" y="-63" width="16" height="24" rx="7"/>
-<circle cy="-39" r="5" stroke="#ff905e"/><circle r="5" stroke="#ff905e"/>
-</g>
-<path d="M-39 25l-24-18-16-32 14-7 19 27 13 6Z"/>
-<circle cx="-56" cy="1" r="5" stroke="#ff905e"/>
 <path d="M-24 0h48v22L12 34h-24l-12-12Z" stroke="#666761"/>
 <path d="M-10 16h20M0 6v20M-19 61h38" stroke="#ff905e"/>
+<g transform="translate(-31 -21) rotate(-8)" class="digit" style="--start:0.00s; --open:-34px; --bent:-16.32px; --straight:-23px; --curl:19.09px">
+  <g class="base"><rect x="-8" y="-34" width="16" height="34" rx="6"/></g>
+  <circle r="5" stroke="#ff905e" fill="#27292b"/>
+  <g class="hinge" transform="translate(0 -34)">
+    <g class="middle"><rect x="-7.5" y="-23" width="15" height="23" rx="6"/></g>
+    <circle r="5" stroke="#ff905e" fill="#27292b"/>
+    <g class="end" transform="translate(0 -23)">
+      <g class="tip"><rect x="-7" y="-18" width="14" height="18" rx="6"/></g>
+      <circle r="4" stroke="#ff905e"/>
+    </g>
+  </g>
+</g>
+<g transform="translate(-9 -21) rotate(-2)" class="digit" style="--start:0.92s; --open:-39px; --bent:-18.72px; --straight:-28px; --curl:23.24px">
+  <g class="base"><rect x="-8" y="-39" width="16" height="39" rx="6"/></g>
+  <circle r="5" stroke="#ff905e" fill="#27292b"/>
+  <g class="hinge" transform="translate(0 -39)">
+    <g class="middle"><rect x="-7.5" y="-28" width="15" height="28" rx="6"/></g>
+    <circle r="5" stroke="#ff905e" fill="#27292b"/>
+    <g class="end" transform="translate(0 -28)">
+      <g class="tip"><rect x="-7" y="-21" width="14" height="21" rx="6"/></g>
+      <circle r="4" stroke="#ff905e"/>
+    </g>
+  </g>
+</g>
+<g transform="translate(13 -21) rotate(4)" class="digit" style="--start:1.84s; --open:-36px; --bent:-17.28px; --straight:-25px; --curl:20.75px">
+  <g class="base"><rect x="-8" y="-36" width="16" height="36" rx="6"/></g>
+  <circle r="5" stroke="#ff905e" fill="#27292b"/>
+  <g class="hinge" transform="translate(0 -36)">
+    <g class="middle"><rect x="-7.5" y="-25" width="15" height="25" rx="6"/></g>
+    <circle r="5" stroke="#ff905e" fill="#27292b"/>
+    <g class="end" transform="translate(0 -25)">
+      <g class="tip"><rect x="-7" y="-19" width="14" height="19" rx="6"/></g>
+      <circle r="4" stroke="#ff905e"/>
+    </g>
+  </g>
+</g>
+<g transform="translate(35 -21) rotate(12)" class="digit" style="--start:2.76s; --open:-28px; --bent:-13.44px; --straight:-20px; --curl:16.60px">
+  <g class="base"><rect x="-8" y="-28" width="16" height="28" rx="6"/></g>
+  <circle r="5" stroke="#ff905e" fill="#27292b"/>
+  <g class="hinge" transform="translate(0 -28)">
+    <g class="middle"><rect x="-7.5" y="-20" width="15" height="20" rx="6"/></g>
+    <circle r="5" stroke="#ff905e" fill="#27292b"/>
+    <g class="end" transform="translate(0 -20)">
+      <g class="tip"><rect x="-7" y="-15" width="14" height="15" rx="6"/></g>
+      <circle r="4" stroke="#ff905e"/>
+    </g>
+  </g>
+</g>
+<g class="digit" transform="translate(-37 17) rotate(-48)" style="--start:3.68s">
+  <g class="thumb">
+    <rect x="-9" y="-27" width="18" height="28" rx="7"/>
+    <g transform="translate(0 -26) rotate(20)">
+      <g class="thumbTip"><rect x="-8" y="-33" width="16" height="33" rx="6"/></g>
+      <circle r="5" stroke="#ff905e" fill="#27292b"/>
+    </g>
+    <circle r="5" stroke="#ff905e" fill="#27292b"/>
+  </g>
+</g>
 </g>
 </svg>
