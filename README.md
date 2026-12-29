@@ -1,6 +1,6 @@
 ![Hello, I'm Ali. Embedded software and robotics student.](assets/oxide-board.svg)
 
-![Now building a robotic hand. Learning embedded software development in C.](assets/now.svg)
+![Now building a robotic hand. Learning embedded software development in C.](assets/now.svg?v=f4cd2646)
 
 ## Tech stack
 
