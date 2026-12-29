@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232.79999999999998" viewBox="0 0 800 194">
+<title>Emergency dispatch queue · C++17</title>
+<style>
+text{font-family:Arial,sans-serif;fill:#f7eee0}
+.mono{font-family:Consolas,'Liberation Mono',monospace}
+.orange{fill:#ff905e}
+.muted{fill:#c4c1b8}
+
+</style>
+<rect x="1" y="1" width="798" height="192" rx="18" fill="#151618" stroke="#454442" stroke-width="2"/>
+<g transform="translate(31 34)" stroke="#ff905e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 17h8L15 2l8 30 6-15h9"/>
+</g>
+<text x="87" y="61" font-size="34" font-weight="bold">Emergency dispatch queue</text>
+<path d="M733 62l27-27m-24 0h24v24" stroke="#c4c1b8" stroke-width="3" fill="none"/>
+<path d="M32 84h736" stroke="#454442"/>
+<text x="32" y="152" class="mono orange" font-size="48" font-weight="bold">22.6 ms</text>
+<g font-size="26" class="muted">
+<text x="284" y="128">Heap + hash table vs. 478.8 ms for</text>
+<text x="284" y="162" class="muted">a sorted array · 100,000 requests</text>
+</g>
+</svg>

@@ -1,38 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="186" viewBox="0 0 1000 186">
-  <title>UART 8N1 · ASCII A, 0x41, least significant bit first</title>
-  <defs>
-    <clipPath id="frame"><rect width="1000" height="186" rx="14"/></clipPath>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#52716a" opacity=".19"/></pattern>
-  </defs>
-  <g clip-path="url(#frame)" font-family="Arial, sans-serif" fill="#203c39">
-    <rect width="1000" height="186" fill="#f5f3ec"/>
-    <text x="40" y="44" font-size="24" font-weight="bold">UART</text>
-    <text x="126" y="44" font-size="21" fill="#526c63">8N1</text>
-    <text x="960" y="44" text-anchor="end" font-size="22" font-family="monospace">ASCII ‘A’  /  0x41</text>
-    <rect x="100" y="66" width="80" height="70" fill="#eadfcd"/>
-    <rect x="820" y="66" width="80" height="70" fill="#eadfcd"/>
-    <rect x="180" y="66" width="640" height="70" fill="#e3ebe2"/>
-    <path d="M100 66v70
-      M180 66v70
-      M260 66v70
-      M340 66v70
-      M420 66v70
-      M500 66v70
-      M580 66v70
-      M660 66v70
-      M740 66v70
-      M820 66v70
-      M900 66v70" stroke="#95a99e" stroke-dasharray="3 4"/>
-    <path d="M40 80H100V122H180V80H260V122H660V80H740V122H820V80H960" stroke="#286056" stroke-width="4" fill="none" stroke-linejoin="round"/>
-    <g font-size="20" text-anchor="middle"><text x="140" y="163">Start</text>
-      <text x="220" y="163">1</text>
-      <text x="300" y="163">0</text>
-      <text x="380" y="163">0</text>
-      <text x="460" y="163">0</text>
-      <text x="540" y="163">0</text>
-      <text x="620" y="163">0</text>
-      <text x="700" y="163">1</text>
-      <text x="780" y="163">0</text>
-      <text x="860" y="163">Stop</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338.4" viewBox="0 0 800 282">
+<title>A on the wire · 0x41 · UART 8N1</title>
+<style>
+text{font-family:Arial,sans-serif;fill:#f7eee0}
+.mono{font-family:Consolas,'Liberation Mono',monospace}
+.orange{fill:#ff905e}
+.muted{fill:#c4c1b8}
+.sweep{animation:scan 4s linear infinite}
+@keyframes scan{from{transform:translateX(-20px)}to{transform:translateX(790px)}}
+@media(prefers-reduced-motion:reduce){.sweep{display:none}}
+</style>
+<rect x="1" y="1" width="798" height="280" rx="18" fill="#151618" stroke="#454442" stroke-width="2"/>
+<defs>
+<pattern id="grid" width="34" height="24" patternUnits="userSpaceOnUse" x="60" y="88"><path d="M34 0H0V24" stroke="#343535" fill="none"/></pattern>
+<clipPath id="display"><rect x="22" y="76" width="756" height="135" rx="8"/></clipPath>
+</defs>
+<text x="31" y="51" class="mono orange" font-size="29" font-weight="bold">UART / 8N1</text>
+<text x="769" y="51" class="mono" text-anchor="end" font-size="29">'A' = 0x41</text>
+<g clip-path="url(#display)">
+<rect x="22" y="76" width="756" height="135" fill="#0e1011"/>
+<rect x="22" y="76" width="756" height="135" fill="url(#grid)"/>
+<path d="M60 76v135 M128 76v135 M196 76v135 M264 76v135 M332 76v135 M400 76v135 M468 76v135 M536 76v135 M604 76v135 M672 76v135 M740 76v135" stroke="#5f605a" stroke-dasharray="4 5"/>
+<path d="M22 112H60V184H128V112H196V184H536V112H604V184H672V112H778" stroke="#ff905e" fill="none" stroke-width="5" stroke-linejoin="round"/>
+<g class="sweep"><path d="M22 76v135" stroke="#fff1c5" stroke-width="2"/><path d="M10 76v135" stroke="#ffad73" stroke-opacity=".14" stroke-width="22"/></g>
+</g>
+<g text-anchor="middle" font-size="27">
+<text x="94" y="252" class="muted">Start</text>
+<text x="162" y="252" class="mono">1</text>
+<text x="230" y="252" class="mono">0</text>
+<text x="298" y="252" class="mono">0</text>
+<text x="366" y="252" class="mono">0</text>
+<text x="434" y="252" class="mono">0</text>
+<text x="502" y="252" class="mono">0</text>
+<text x="570" y="252" class="mono">1</text>
+<text x="638" y="252" class="mono">0</text>
+<text x="706" y="252" class="muted">Stop</text>
+</g>
 </svg>
